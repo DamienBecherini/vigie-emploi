@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.3 — November 2026
+
+### Documentation
+
+- The sample résumé is now that of a fictitious developer, Camille Moreau: `docs/examples/CV-sample.md` and `CV-sample.fr.md` replace the author's résumé, with their six PDFs (`CV-sample-<template>[.fr].pdf`) and the previews of the README. It no longer carries anyone's personal data and no longer needs updating. No change to the application.
+- 0.7.2 is not published on npm: go from 0.7.1 straight to 0.7.3.
+
 ## 0.7.2 — November 2026
 
 ### Documentation

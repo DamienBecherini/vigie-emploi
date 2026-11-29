@@ -148,10 +148,10 @@ describe('standalone MCP server (in memory)', () => {
   });
 
   it('reads the text of a dropped PDF and returns an image as an image', async () => {
-    copyFileSync(join(ROOT, 'docs', 'examples', 'CV-damien-becherini-plain.fr.pdf'), join(workspace, 'a-deposer', 'CV.pdf'));
+    copyFileSync(join(ROOT, 'docs', 'examples', 'CV-sample-plain.fr.pdf'), join(workspace, 'a-deposer', 'CV.pdf'));
     const pdf = text(await call('read_file', { path: 'a-deposer/CV.pdf' }));
     expect(pdf).toMatch(/PDF, 2 page\(s\), extracted text/);
-    expect(pdf).toContain('Damien BECHERINI');
+    expect(pdf).toContain('Camille MOREAU');
     expect(pdf).toContain('----- page 2 / 2 -----');
 
     copyFileSync(join(ROOT, 'docs', 'screenshots', readdirPng()), join(workspace, 'a-deposer', 'capture.png'));

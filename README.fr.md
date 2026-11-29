@@ -52,11 +52,11 @@ L'application **n'appelle aucun modèle d'IA** : c'est votre agent qui lit et r�
 Les CV s'écrivent en Markdown et sortent en PDF A4 de deux pages, avec trois gabarits fournis : `plain` (sobre, à empattements), `modern` (bandeau de couleur) et `compact` (une colonne, dense). L'IA peut aussi adapter la feuille de style à un modèle que vous lui montrez.
 
 <div align="center">
-<a href="docs/examples/CV-damien-becherini-plain.fr.pdf"><img src="docs/screenshots/cv-plain.fr.png" alt="CV de l'auteur, gabarit `plain` (page 1 du PDF)" width="32%"></a>
-<a href="docs/examples/CV-damien-becherini-modern.fr.pdf"><img src="docs/screenshots/cv-modern.fr.png" alt="CV de l'auteur, gabarit `modern` (page 1 du PDF)" width="32%"></a>
-<a href="docs/examples/CV-damien-becherini-compact.fr.pdf"><img src="docs/screenshots/cv-compact.fr.png" alt="CV de l'auteur, gabarit `compact` (page 1 du PDF)" width="32%"></a>
+<a href="docs/examples/CV-sample-plain.fr.pdf"><img src="docs/screenshots/cv-plain.fr.png" alt="CV d'exemple d'une développeuse fictive, gabarit `plain` (page 1 du PDF)" width="32%"></a>
+<a href="docs/examples/CV-sample-modern.fr.pdf"><img src="docs/screenshots/cv-modern.fr.png" alt="CV d'exemple d'une développeuse fictive, gabarit `modern` (page 1 du PDF)" width="32%"></a>
+<a href="docs/examples/CV-sample-compact.fr.pdf"><img src="docs/screenshots/cv-compact.fr.png" alt="CV d'exemple d'une développeuse fictive, gabarit `compact` (page 1 du PDF)" width="32%"></a>
 
-<em>Mon propre CV, écrit avec vigie-emploi et rendu avec chacun des trois gabarits (première page ; cliquez pour ouvrir le PDF complet). Source Markdown : <a href="docs/examples/CV-damien-becherini.fr.md">docs/examples/CV-damien-becherini.fr.md</a>.</em>
+<em>CV d'exemple d'une développeuse fictive, écrit en Markdown et rendu avec chacun des trois gabarits (première page ; cliquez pour ouvrir le PDF complet). Source Markdown : <a href="docs/examples/CV-sample.fr.md">docs/examples/CV-sample.fr.md</a>.</em>
 </div>
 
 ## Ce qu'il faut

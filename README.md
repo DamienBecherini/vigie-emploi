@@ -54,11 +54,11 @@ The application **calls no AI model**: your agent reads and writes, the applicat
 Résumés are written in Markdown and rendered as two-page A4 PDFs, with three templates: "plain" (serif), "modern" (colour banner) and "compact" (single column, dense). The AI can also adapt the stylesheet to a model you show it.
 
 <div align="center">
-<a href="docs/examples/CV-damien-becherini-plain.pdf"><img src="docs/screenshots/cv-plain.png" alt="The author's résumé, “plain” template (page 1 of the PDF)" width="32%"></a>
-<a href="docs/examples/CV-damien-becherini-modern.pdf"><img src="docs/screenshots/cv-modern.png" alt="The author's résumé, “modern” template (page 1 of the PDF)" width="32%"></a>
-<a href="docs/examples/CV-damien-becherini-compact.pdf"><img src="docs/screenshots/cv-compact.png" alt="The author's résumé, “compact” template (page 1 of the PDF)" width="32%"></a>
+<a href="docs/examples/CV-sample-plain.pdf"><img src="docs/screenshots/cv-plain.png" alt="Sample résumé of a fictitious developer, “plain” template (page 1 of the PDF)" width="32%"></a>
+<a href="docs/examples/CV-sample-modern.pdf"><img src="docs/screenshots/cv-modern.png" alt="Sample résumé of a fictitious developer, “modern” template (page 1 of the PDF)" width="32%"></a>
+<a href="docs/examples/CV-sample-compact.pdf"><img src="docs/screenshots/cv-compact.png" alt="Sample résumé of a fictitious developer, “compact” template (page 1 of the PDF)" width="32%"></a>
 
-<em>My own résumé, written with vigie-emploi and rendered with each of the three templates (first page; click to open the full PDF). Markdown source: <a href="docs/examples/CV-damien-becherini.md">docs/examples/CV-damien-becherini.md</a>.</em>
+<em>Sample résumé of a fictitious developer, written in Markdown and rendered with each of the three templates (first page; click to open the full PDF). Markdown source: <a href="docs/examples/CV-sample.md">docs/examples/CV-sample.md</a>.</em>
 </div>
 
 ## Requirements

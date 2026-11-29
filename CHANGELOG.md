@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.2 — November 2026
+
+### Documentation
+
+- Sample résumé up to date (29/11/2026): the author's résumé in `docs/examples/` (Markdown, English and French) and its six PDFs and previews follow his current résumé (title, figures, experience titles). No change to the application.
+
 ## 0.7.1 — November 2026
 
 ### Fixes

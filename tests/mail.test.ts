@@ -29,6 +29,11 @@ const NOW = new Date('2026-11-17T10:00:00Z');
 const FOLDER = 'Alertes emploi';
 const LINKEDIN = readFileSync(join(import.meta.dirname, 'fixtures', 'emails', 'linkedin.eml'), 'latin1');
 const raw = (subject: string) => `From: alertes@example.test\r\nSubject: ${subject}\r\n\r\nrien`;
+/** Yesterday as an IMAP date, for the tests that run on the real clock: a fixed date ends up outside the 14-day window. */
+const yesterday = () => {
+  const [, day, month, year] = new Date(Date.now() - 86400000).toUTCString().split(' ');
+  return `${day}-${month}-${year} 10:00:00 +0000`;
+};
 
 let server: ReturnType<typeof hoodiecrow>;
 let port: number;
@@ -133,7 +138,7 @@ describe('IMAP fetch', () => {
   });
 
   it('ingestion: fetch, then offers in the database and e-mails deleted; error reported without blocking', async () => {
-    await start([{ raw: LINKEDIN, internaldate: '16-Nov-2026 10:00:00 +0100' }]);
+    await start([{ raw: LINKEDIN, internaldate: yesterday() }]);
     const store: SecretStore = { backend: () => 'file', get: () => 'testpass', set() {}, remove() {} };
     const config = { emails: inbox, fetchJsonLd: false, excludedTitles: [], rejectedEmployers: [], mail: mail() };
     // The client options of the test server go through the configuration (port, no TLS).
@@ -152,7 +157,7 @@ describe('IMAP fetch', () => {
 
 describe('dashboard API', () => {
   it('folders, save (password kept out of the page and the workspace), state, fetch, forget', async () => {
-    await start([{ raw: LINKEDIN, internaldate: '16-Nov-2026 10:00:00 +0100' }]);
+    await start([{ raw: LINKEDIN, internaldate: yesterday() }]);
     const keyring = mkdtempSync(join(tmpdir(), 'vigie-keyring-'));
     const file = join(inbox, 'vigie-emploi.config.json');
     writeFileSync(file, JSON.stringify({ dataDir: '.', port: 4410 }, null, 2));
